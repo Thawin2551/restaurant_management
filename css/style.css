@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;   
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, rgb(255, 255, 255), rgb(252, 248, 241));
+}
+
+.header {
+    padding: 27px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: end;
+}
+
+.header a {
+    color: #000;
+    text-decoration: none;
+    cursor:pointer;
+}
+
+.header a:hover {
+    color: rgb(31, 81, 219);
+}
+
+.main {
+    margin-left: 15%;
+    padding: 20px;
+}
+
+.sub-header {
+    justify-content: space-around;
+    display: flex;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    height: 100vh;
+    width: 15%;
+    background-color: rgb(110, 117, 182);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.sidebar-text a {
+    display: block;
+    color: white;
+    padding: 29px;
+    text-decoration: none;
+    text-align: center;
+    font-size: 15px;
+    border-bottom: 1px solid #ccc;
+    transition: background-color 0.1s ease-in-out;
+}
+
+.sidebar-button {
+    background-color: rgb(31, 81, 219);
+}
+
+.sidebar-button:hover {
+    background-color: rgb(20, 60, 180);
+}
+
+.logout-sidebar {
+    background-color: rgb(219, 31, 31); 
+}
+
+.logout-sidebar:hover {
+    background-color: rgb(180, 20, 20); 
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+form {
+    width: 350px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.form input, .form select{
+    display: block;
+    padding: 8px;
+    margin: 12px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+
+.form textarea {
+    display: block;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+    resize: vertical;
+}
+
+.btn {
+    background-color: rgb(15, 86, 239);
+    color: white;
+    cursor: pointer
+}
+
+.btn:hover {
+    background-color: rgb(12, 60, 173);
+    transition: 0.1s ease-in-out;
+}
+
+.register-btn {
+    background-color: rgb(7, 165, 25);
+    color:white;
+    cursor: pointer
+}
+
+.register-btn:hover {
+    background-color: darkgreen;
+}
+
+p {
+    font-size: 14px;
+    text-align: center;
+    margin: 15px 0;
+}
+
+p a {
+    text-decoration: none;
+}
+
+p a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,193 @@
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: sans-serif;
+    }
+    
+.animated-gradient-text {
+    background: linear-gradient(
+        to right,
+        #3b68db 0%,  /* สีซ้าย */
+        #ffff 25%,
+        #4987e3 50%, /* สีตรงกลาง */
+        #fff 75%,
+        #3b68db 100% /* สีขวา (ทำซ้ำสีซ้ายเพื่อให้เอฟเฟกต์วนซ้ำได้ดี) */
+    );
+    background-size: 300% auto;
+    
+    font-size: 3rem;
+    font-weight: bold;
+    text-align: center;
+    
+    -webkit-background-clip: text;
+    background-clip: text;
+    
+    -webkit-text-fill-color: transparent;
+    
+    animation: gradient-shimmer 5s linear infinite;
+
+}
+
+
+@keyframes gradient-shimmer {
+
+    0% {
+        background-position: 0% center; 
+    }
+    
+    100% {
+        background-position: 100% center; 
+    }
+}
+
+nav {
+    padding: 25px 0;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    top: 0;
+    position: sticky;
+    z-index: 50;
+    background-color: white;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 300px;
+    text-align: center;
+    align-items: center;
+}
+
+.ul-container {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+}
+
+nav li {
+    list-style: none;
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+header {
+    padding: 50px;
+    background-color: #d4073aff
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: center ;
+}
+
+.dashboard-btn {
+    background-color: #1db91fff; 
+    border-radius: 5px; 
+    padding: 10px; 
+    color: white;
+    transition: 0.3s ease-in-out;
+}
+
+.dashboard-btn:hover {
+    background-color: #1aa21cff;
+}
+
+.sign-up-btn {
+    background-color: #959895ff; 
+    border-radius: 5px; 
+    padding: 10px; 
+    color: white;
+}
+
+.sign-up-btn:hover {
+    background-color: #767676ff;
+}
+
+.login-btn {
+    background-color: #2f66deff; 
+    border-radius: 5px; 
+    padding: 10px 18px; 
+    color: white;
+}
+
+.login-btn:hover {
+    background-color: #1f48a1ff; 
+}
+
+.logout-btn {
+    background-color: #dc1a41ff; 
+    border-radius: 5px; 
+    padding: 10px; 
+    color: white;
+    transition: 0.3s ease-in-out;
+}
+
+.logout-btn:hover {
+    background-color: #d2092aff; 
+}
+
+.product-list {
+    background-color: #f5f4f4ff;
+    padding: 30px;
+}
+
+.product-card {
+    display:flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+    background-color: white; 
+}
+
+.card:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15); 
+}   
+
+.card img {
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.card-product-message {
+    padding: 0 20px 20px 20px; /* เพิ่ม padding ด้านล่าง */
+    text-align: center; /* 💡 แก้ไข: จัดข้อความให้อยู่ตรงกลาง */
+}
+
+.buy-container {
+    margin: 30px 0;
+    margin-bottom: 45px;
+}
+
+.buy-btn {
+    background-color: #26ac2dff;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+    padding: 12px 20px;
+}
+
+.buy-btn:hover {
+    background-color: #1a9e20ff;
+}
+
+footer {
+  background-color: #333; /* Dark background color */
+  color: white; /* White text color */
+  text-align: center; /* Center align text */
+  padding: 20px; /* Some padding for spacing */
+  width: 100%; /* Full width */
+}
